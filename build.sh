@@ -13,8 +13,10 @@ KS="${KEYSTORE:-blip.keystore}"
 
 rm -rf build unsigned.apk aligned.apk Blip.apk; mkdir -p build/classes build/dex
 
-"$BT/aapt2" link -o base.apk --manifest AndroidManifest.xml -I "$AJ" \
-  --min-sdk-version 26 --target-sdk-version 34 --version-code 7 --version-name 1.0.6 --auto-add-overlay
+"$BT/aapt2" compile --dir res -o build/res.zip
+
+"$BT/aapt2" link -o base.apk --manifest AndroidManifest.xml -I "$AJ" build/res.zip \
+  --min-sdk-version 26 --target-sdk-version 34 --version-code 8 --version-name 1.0.7 --auto-add-overlay
 
 javac -source 1.8 -target 1.8 -classpath "$AJ" -d build/classes src/au/com/jmarrone/blip/*.java
 
