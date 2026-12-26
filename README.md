@@ -1,10 +1,7 @@
-<img src="icon.png" alt="Blip icon" width="120" align="left">
+<p align="left"><img src="icon.png" alt="Blip icon" width="120"></p>
 
 # Blip
 
-Restores the old blinking-notification behaviour on phones without a notification LED.
-
-<br clear="left">
 
 
 Blip restores the old blinking-notification behaviour on phones without a notification LED (tested on Samsung Galaxy S26 FE / One UI 6+, Android 13+). When an SMS arrives while the screen is off, the screen wakes and shows a small pulsing dot in the top-right corner that keeps blinking until you open or clear the message.
