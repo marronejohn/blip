@@ -1,0 +1,9 @@
+*.apk
+*.idsig
+blip.keystore
+*.keystore
+*.keystore.pass
+build/
+base.apk
+unsigned.apk
+aligned.apk
