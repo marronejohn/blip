@@ -1,4 +1,11 @@
+<img src="icon.png" alt="Blip icon" width="120" align="left">
+
 # Blip
+
+Restores the old blinking-notification behaviour on phones without a notification LED.
+
+<br clear="left">
+
 
 Blip restores the old blinking-notification behaviour on phones without a notification LED (tested on Samsung Galaxy S26 FE / One UI 6+, Android 13+). When an SMS arrives while the screen is off, the screen wakes and shows a small pulsing dot in the top-right corner that keeps blinking until you open or clear the message.
 
@@ -18,7 +25,7 @@ Blip restores the old blinking-notification behaviour on phones without a notifi
 3. In Blip, set **Wake and blink** on for the dark-screen case.
 4. For the cleanest result: turn AOD off (Settings > Lock screen and AOD > Always On Display) and leave Lock screen notifications on Show content so Messages still surfaces its own text if you want it.
 
-Nothing else to configure. No cloud, no subscription, ~33 KB.
+Nothing else to configure. No cloud, no subscription, ~80 KB.
 
 ## How it works (for the curious)
 
